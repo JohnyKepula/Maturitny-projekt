@@ -1,0 +1,220 @@
+.gallery {
+    background-color: #f4f4f4;
+    padding: 50px 20px;
+    text-align: center;
+}
+
+.gallery h2 {
+    font-size: 50px;
+    margin-bottom: 50px;
+    color: #333;
+}
+
+.imagegallery {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 20px;
+}
+
+a.card {
+    background-color: #fff;
+    border-radius: 20px;
+    width: 300px;
+    padding: 10px;
+    text-decoration: none;
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.1);
+    transition: 0.4s ease-in-out;
+}
+
+a.card:hover {
+    transform: scale(1.03);
+    box-shadow: 0 8px 20px rgba(0, 0, 0, 0.2);
+}
+
+.galleryimgholder {
+    height: 300px;
+    overflow: hidden;
+    border-radius: 16px;
+    position: relative;
+}
+
+.galleryimg {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    object-position: center;
+    transition: 0.3s ease-in-out;
+}
+
+a.card:hover .galleryimg {
+    transform: scale(1.1);
+}
+
+.description {
+    background-color: #ff5722;
+    color: #ffffff;
+    padding: 10px;
+    margin-top: 10px;
+    border-radius: 0 0 20px 20px;
+    font-weight: bold;
+    transition: 0.3s ease-in-out;
+}
+
+.description:hover {
+    background-color: #ff3b68;
+}
+
+.search-bar {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    margin-bottom: 30px;
+    gap: 15px;
+}
+
+.search-bar form {
+    width: 100%;
+    max-width: 400px;
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+}
+
+.search-bar input[type="search"],
+.search-bar select {
+    width: 100%;
+    padding: 12px 20px;
+    border: 1px solid #ccc;
+    border-radius: 25px;
+    font-size: 16px;
+    transition: 0.3s ease;
+    box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+}
+
+.search-bar input[type="search"]:focus,
+.search-bar select:focus {
+    border-color: #e91e63;
+    box-shadow: 0 4px 8px rgba(233, 30, 99, 0.4);
+}
+
+.search-bar button,
+.search-bar .clear-button {
+    width: 100%;
+    padding: 10px 20px;
+    border: none;
+    border-radius: 25px;
+    background-color: #e91e63;
+    color: white;
+    font-size: 14px;
+    font-weight: bold;
+    cursor: pointer;
+    transition: 0.3s ease-in-out;
+    box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+}
+
+.search-bar button:hover,
+.search-bar .clear-button:hover {
+    background-color: #ff5722;
+}
+
+.author {
+    font-size: 12px;
+    color: #777;
+    margin-bottom: 5px;
+}
+
+.price {
+    font-size: 14px;
+    font-weight: bold;
+    color: #e67e22;
+    margin-bottom: 10px;
+}
+
+.add-to-cart-btn {
+    background-color: #e67e22;
+    color: #fff;
+    padding: 8px 15px;
+    border: none;
+    border-radius: 5px;
+    text-transform: uppercase;
+    font-size: 12px;
+    font-weight: bold;
+    cursor: pointer;
+    transition: 0.2s ease-in-out;
+}
+
+.add-to-cart-btn:hover {
+    background-color: #d35400;
+}
+
+@media (max-width: 600px) {
+    .gallery {
+        padding: 30px 10px;
+    }
+    .gallery h2 {
+        font-size: 36px;
+        margin-bottom: 30px;
+    }
+    .imagegallery {
+        gap: 15px;
+    }
+    a.card {
+        width: 90%;
+        padding: 10px;
+    }
+    .galleryimgholder {
+        height: 200px;
+    }
+    .description {
+        font-size: 14px;
+        padding: 8px;
+    }
+    .search-bar form {
+        max-width: 300px;
+    }
+    .search-bar input[type="search"],
+    .search-bar select {
+        padding: 10px 15px;
+        font-size: 14px;
+    }
+    .search-bar button,
+    .search-bar .clear-button {
+        padding: 8px 15px;
+        font-size: 12px;
+    }
+}
+
+@media (min-width: 601px) and (max-width: 1024px) {
+    .gallery {
+        padding: 40px 15px;
+    }
+    .gallery h2 {
+        font-size: 42px;
+        margin-bottom: 40px;
+    }
+    a.card {
+        width: 45%;
+        padding: 10px;
+    }
+    .galleryimgholder {
+        height: 250px;
+    }
+    .description {
+        font-size: 16px;
+        padding: 10px;
+    }
+    .search-bar form {
+        max-width: 350px;
+    }
+    .search-bar input[type="search"],
+    .search-bar select {
+        padding: 11px 18px;
+        font-size: 15px;
+    }
+    .search-bar button,
+    .search-bar .clear-button {
+        padding: 9px 18px;
+        font-size: 13px;
+    }
+}

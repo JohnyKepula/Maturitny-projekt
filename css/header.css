@@ -1,0 +1,365 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background-color: #f4f4f4;
+    color: #333;
+}
+
+.head {
+    background-image: url('../images.inc/background1.jpg');
+    background-size: cover;
+    background-position: top;
+    text-align: center;
+    padding: 50px;
+    color: #f4f4f4;
+}
+
+.container {
+    width: 100%;
+    margin-bottom: 100px;
+}
+
+.navbar {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding-bottom: 10px;
+    position: relative;
+}
+
+.navbar img {
+    max-width: 250px;
+    height: auto;
+    transition: 0.4s ease;
+    margin: 0 auto;
+}
+
+.navbar img:hover {
+    transform: scale(1.1);
+}
+
+.navbar ul {
+    list-style: none;
+    display: flex;
+}
+
+.navbar ul li {
+    padding: 20px;
+    font-size: 25px;
+    margin-right: 10px;
+    position: relative;
+}
+
+.navbar a {
+    color: #ffffff;
+    text-decoration: none;
+}
+
+.navlink {
+    margin: 10px 20px;
+    position: relative;
+    transition: 0.4s;
+}
+
+.navlink::before {
+    content: "";
+    position: absolute;
+    width: 0;
+    height: 4px;
+    bottom: -5px;
+    left: 50%;
+    transform: translateX(-50%);
+    background-color: #ED2345;
+    transition: 0.3s;
+}
+
+.navlink:hover {
+    color: #ED2345;
+}
+
+.navlink:hover::before {
+    width: 100%;
+}
+
+.headcontent {
+    text-align: center;
+}
+
+.headcontent h1 {
+    color: #ED2345;
+    font-size: 150px;
+    margin-bottom: 10px;
+    display: flex;
+    justify-content: center;
+}
+
+.headcontent p {
+    color: #ED2345;
+    font-size: 50px;
+}
+
+.subbutton {
+    background-color: #ff5722;
+    color: #ffffff;
+    padding: 10px 20px;
+    text-decoration: none;
+    border-radius: 5px;
+    font-weight: bold;
+    transition: 0.5s ease;
+}
+
+.subbutton:hover {
+    background-color: #ff3b68;
+}
+
+.dropdown {
+    position: relative;
+    display: inline-block;
+}
+
+.dropdown-trigger {
+    cursor: pointer;
+    padding: 10px;
+    color: white;
+    border-radius: 6px;
+}
+
+.dropdown-trigger i {
+    transition: 0.3s ease-in-out;
+}
+
+.dropdown:hover .dropdown-trigger i,
+.dropdown.active .dropdown-trigger i {
+    transform: rotate(180deg);
+}
+
+.dropdown-content {
+    display: none;
+    position: absolute;
+    z-index: 1;
+    right: 0;
+    top: 100%;
+    background: white;
+    min-width: 220px;
+    box-shadow: 0 8px 16px rgba(0, 0, 0, 0.2);
+    border-radius: 8px;
+    padding: 10px;
+    animation: 0.3s ease-in-out;
+}
+
+.dropdown-content a {
+    color: black;
+    text-decoration: none;
+    display: block;
+    padding: 10px 15px;
+    border-radius: 6px;
+    transition:  0.3s ease;
+}
+
+.dropdown-content a:hover {
+    background: #b9b7b7;
+}
+
+.dropdown:hover .dropdown-content {
+    display: block;
+}
+
+@keyframes fadeIn {
+    from {
+        opacity: 0;
+        transform: translateY(-10px);
+    }
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+.cart-count {
+    position: absolute;
+    top: -5px;
+    right: -10px;
+    background: #e67e22;
+    color: white;
+    border-radius: 50%;
+    font-size: 12px;
+    padding: 2px 6px;
+    font-weight: bold;
+}
+
+.fas.fa-shopping-cart {
+    font-size: 20px;
+}
+
+form {
+    max-width: 500px;
+    margin: 0 auto;
+    padding-top: 50px;
+    display: flex;
+    flex-direction: column;
+}
+
+label {
+    font-weight: bold;
+    margin-top: 10px;
+}
+
+input, textarea, button {
+    padding: 10px;
+    margin-top: 5px;
+    font-size: 1rem;
+}
+
+button {
+    background-color: #ff5722;
+    color: white;
+    border: none;
+    cursor: pointer;
+    transition: 0.3s ease;
+}
+
+button:hover {
+    background-color: #ff3b68;
+}
+
+.burger-icon {
+    display: none;
+}
+
+@media (min-width: 1025px) {
+    .navbar ul li {
+        font-size: 25px;
+        padding: 20px;
+    }
+    .headcontent h1 {
+        font-size: 150px;
+    }
+    .headcontent p {
+        font-size: 50px;
+    }
+    .subbutton {
+        font-size: 16px;
+        padding: 10px 20px;
+    }
+}
+
+@media (max-width: 1024px) {
+    .navbar ul li {
+        font-size: 20px;
+        padding: 15px;
+    }
+    .headcontent h1 {
+        font-size: 100px;
+    }
+    .headcontent p {
+        font-size: 40px;
+    }
+    .subbutton {
+        font-size: 14px;
+        padding: 10px 18px;
+    }
+}
+
+@media (max-width: 1234px) {
+    .navbar {
+        flex-direction: column;
+        align-items: center;
+    }
+    .navbar ul {
+        display: none;
+        flex-direction: column;
+        background-color: #333;
+        width: 100%;
+        position: absolute;
+        top: 60px;
+        left: 0;
+        right: 0;
+        box-shadow: 0 0 10px rgba(0, 0, 0, 0.1);
+        animation: 0.5s ease-out;
+        align-items: flex-end;
+    }
+    .navbar ul li {
+        font-size: 22px;
+        text-align: right;
+        padding: 10px 20px;
+    }
+    .dropdown-content a {
+        font-size: 20px;
+    }
+    .headcontent h1 {
+        font-size: 80px;
+    }
+    .headcontent p {
+        font-size: 30px;
+    }
+    .subbutton {
+        padding: 8px 16px;
+    }
+    .burger-icon {
+        display: block;
+        position: relative;
+        margin: 20px auto 0;
+        font-size: 30px;
+        color: black;
+        cursor: pointer;
+    }
+    .navbar ul.active {
+        display: flex;
+    }
+}
+
+@media (max-width: 480px) {
+    .navbar ul li {
+        font-size: 20px;
+        padding: 10px 15px;
+    }
+    .headcontent h1 {
+        font-size: 60px;
+    }
+    .headcontent p {
+        font-size: 20px;
+    }
+    .dropdown-content a {
+        font-size: 15px;
+    }
+    .subbutton {
+        font-size: 12px;
+        padding: 6px 12px;
+    }
+}
+
+@media (max-width: 360px) {
+    .head {
+        padding: 30px;
+    }
+    .headcontent h1 {
+        font-size: 50px;
+    }
+    .headcontent p {
+        font-size: 16px;
+    }
+    .navbar ul li {
+        font-size: 18px;
+        padding: 10px;
+    }
+    .subbutton {
+        font-size: 10px;
+        padding: 5px 10px;
+    }
+}
+
+@keyframes slideDown {
+    from {
+        opacity: 0;
+        transform: translateY(-20px);
+    }
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}

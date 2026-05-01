@@ -1,0 +1,31 @@
+<!-- Email registrácie + štýl-->
+
+<!DOCTYPE html>
+<html lang="sk">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <style>
+        .email-background { background: #ffffff; width: 100%; margin: 0; padding: 0; }
+        .main-container { width: 100%; max-width: 600px; margin: 0 auto; border-collapse: collapse; }
+        .content-cell { padding: 30px; text-align: center; }
+        .logo-image { display: block; width: 100px; margin: 0 auto 20px; }
+        .main-heading { font-size: 28px; color: #333333; margin: 20px 0; }
+        .body-text { font-size: 16px; color: #333333; margin: 10px 0; }
+        .footer-text { font-size: 14px; color: #333333; margin-top: 20px; }
+    </style>
+</head>
+<body class="email-background">
+    <table class="main-container" role="presentation">
+        <tr>
+            <td class="content-cell">
+                <img class="logo-image" src="https://i.imgur.com/JN0Eont.png" alt="Logo">
+                <h1 class="main-heading">Úspešná registrácia</h1>
+                <p class="body-text">Vážený/á {{username}},</p>
+                <p class="body-text">Ďakujeme za registráciu.</p>
+                <p class="footer-text">&copy; Moja Galéria</p>
+            </td>
+        </tr>
+    </table>
+</body>
+</html>

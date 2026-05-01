@@ -1,0 +1,443 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background-color: #f4f4f4;
+    color: #333;
+}
+
+.image-upload-section {
+    background-color: #fff;
+    padding: 50px;
+    width: 30%;
+    min-height: 37vh;
+    margin: 70px auto;
+    border-radius: 10px;
+    box-shadow: 0 0 20px rgba(0, 0, 0, 0.1);
+}
+
+form {
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+}
+
+label {
+    font-size: 16px;
+    font-weight: bold;
+    margin-bottom: 5px;
+}
+
+input, textarea {
+    width: 100%;
+    padding: 10px;
+    margin-bottom: 10px;
+    border: 1px solid #ccc;
+    border-radius: 5px;
+}
+
+textarea {
+    resize: vertical;
+}
+
+button {
+    background-color: #ff5722;
+    color: #fff;
+    padding: 12px 20px;
+    border: none;
+    border-radius: 5px;
+    font-weight: bold;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+button:hover {
+    background-color: #ff3b68;
+}
+
+.vote-summary {
+    padding: 10px;
+    font-size: 14px;
+    color: #555;
+}
+
+.vote-summary span {
+    margin-right: 10px;
+}
+
+.vote-buttons {
+    display: flex;
+    gap: 10px;
+}
+
+.vote-buttons button {
+    padding: 5px 10px;
+    font-size: 14px;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+    transition: 0.3s ease;
+}
+
+.vote-buttons button.like-btn {
+    background-color: #e0f7e9;
+    color: #d32f2f;
+}
+
+.vote-buttons button.like-btn:hover {
+    background-color: #b4ebc6;
+}
+
+.vote-buttons button.dislike-btn {
+    background-color: #fde8e8;
+    color: #d32f2f;
+}
+
+.vote-buttons button.dislike-btn:hover {
+    background-color: #fab7b7;
+}
+
+.card {
+    margin-bottom: 20px;
+}
+
+.cart-count {
+    position: absolute;
+    top: -5px;
+    right: -10px;
+    background: #e67e22;
+    color: white;
+    border-radius: 50%;
+    font-size: 12px;
+    padding: 2px 6px;
+    font-weight: bold;
+    display: inline-block;
+}
+
+.fas.fa-shopping-cart {
+    font-size: 20px;
+}
+
+.banner {
+    display: flex;
+    flex-wrap: wrap;
+    margin-top: 80px;
+}
+.btmcontent {
+    text-align: left;
+}
+
+.left-btm, .right-btm {
+    flex: 1;
+    padding: 50px;
+    align-content: center;
+}
+
+.left-btm img {
+    width: 80%;
+    max-width: 600px;
+    height: auto;
+    margin: 0 auto;
+    display: block;
+}
+
+.right-btm p {
+    font-size: 18px;
+    color: #333;
+    text-align: justify;
+}
+
+.gallery {
+    background-color: #f4f4f4;
+    padding: 20px;
+}
+
+.gallery h2 {
+    font-size: 36px;
+    text-align: center;
+    margin-bottom: 20px;
+}
+
+.imagegallery {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 20px;
+}
+
+a.card {
+    background-color: #f4f4f4;
+    border-radius: 20px;
+    width: 300px;
+    text-decoration: none;
+}
+
+.galleryimgholder {
+    padding: 12px;
+    position: relative;
+}
+
+.galleryimg {
+    width: 100%;
+    border-radius: 12px;
+}
+
+.description {
+    background-color: #ff5722;
+    color: #ffffff;
+    padding: 10px 20px;
+    text-decoration: none;
+    border-radius: 5px;
+    font-weight: bold;
+    text-align: center;
+}
+
+.container h2 {
+    text-align: center;
+    font-size: 36px;
+    margin: 20px;
+}
+
+.about {
+    font-size: 18px;
+    color: #333;
+    text-align: center;
+    margin-top: 100px;
+}
+
+.contact {
+    text-align: center;
+    margin: 20px 0;
+}
+
+.contact h2 {
+    font-size: 36px;
+}
+
+.contact p {
+    font-size: 18px;
+}
+
+.map {
+    width: 50%;
+    height: 500px;
+    margin: 20px 0;
+}
+
+.account-info-section {
+    max-width: 50%;
+    padding: 100px;
+    min-height: 35vh;
+    background-color: #f5f5f5;
+    border: 1px solid #ddd;
+    border-radius: 5px;
+    margin: 200px auto;
+    box-shadow: 0 0 10px rgba(0, 0, 0, 0.1);
+    text-align: center;
+}
+
+.account-info-section h2 {
+    font-size: 36px;
+    margin-bottom: 40px;
+}
+
+.account-info-section p {
+    font-size: 18px;
+    text-align: left;
+    margin-left: 50px;
+}
+
+.login-section, .signup-section {
+    background-color: #fff;
+    padding: 20px;
+    width: 30%;
+    min-height: 37vh;
+    border-radius: 10px;
+    box-shadow: 0 0 20px rgba(0, 0, 0, 0.1);
+    margin: 60px auto;
+}
+
+.signup-section p,
+.login-section p {
+    font-size: 16px;
+    text-align: center;
+    padding-top: 20px;
+}
+
+form {
+    display: flex;
+    flex-direction: column;
+}
+
+input {
+    width: 100%;
+    padding: 10px;
+    margin-bottom: 10px;
+    border: 1px solid #ccc;
+    border-radius: 5px;
+}
+
+label {
+    text-align: center;
+}
+
+button {
+    background-color: #ff5722;
+    color: #fff;
+    padding: 12px 20px;
+    border: none;
+    border-radius: 5px;
+    font-weight: bold;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+button:hover {
+    background-color: #ff3b68;
+}
+
+.error-box {
+    background-color: #f8d7da;
+    color: #721c24;
+    padding: 10px;
+    border-radius: 5px;
+    font-size: 16px;
+}
+
+@media (max-width: 600px) {
+    .image-upload-section {
+        width: 90%;
+        padding: 20px;
+        margin: 20px auto;
+    }
+    form {
+        gap: 8px;
+    }
+    label {
+        font-size: 14px;
+    }
+    input, textarea {
+        padding: 8px;
+        margin-bottom: 8px;
+    }
+    button {
+        padding: 10px 16px;
+        font-size: 14px;
+    }
+    .thanks h1 {
+        font-size: 28px;
+        padding: 10px;
+    }
+    .vote-summary {
+        font-size: 12px;
+        padding: 8px;
+    }
+    .contact p {
+        font-size: 14px;
+    }
+    .btn button {
+        margin: 10px auto;
+        padding: 8px 16px;
+    }
+    .account-info-section {
+        max-width: 90%;
+        padding: 20px;
+        margin: 100px auto;
+    }
+    .login-section, .signup-section {
+        width: 90%;
+        padding: 15px;
+        margin: 30px auto;
+    }
+    .left-btm, .right-btm {
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+        padding: 20px;
+    }
+    .left-btm img {
+        width: 100%;
+        max-width: none;
+        margin: 0 auto 20px;
+        display: block;
+    }
+    .left-btm p,
+    .right-btm p,
+    .contact p {
+        width: 90%;
+        text-align: justify;
+        font-size: 16px;
+        line-height: 1.6;
+        font-family: Georgia, serif;
+        margin-bottom: 15px;
+    }
+}
+
+@media (min-width: 601px) and (max-width: 1024px) {
+    .image-upload-section {
+        width: 70%;
+        padding: 40px;
+        margin: 40px auto;
+    }
+    label {
+        font-size: 15px;
+    }
+    input, textarea {
+        padding: 9px;
+    }
+    button {
+        padding: 11px 18px;
+        font-size: 15px;
+    }
+    .thanks h1 {
+        font-size: 32px;
+        padding: 15px;
+    }
+    .vote-summary {
+        font-size: 13px;
+        padding: 9px;
+    }
+    .right-btm p, 
+    .contact p {
+        font-size: 16px;
+    }
+    .btn button {
+        padding: 9px 18px;
+    }
+    .account-info-section {
+        max-width: 70%;
+        padding: 40px;
+        margin: 150px auto;
+    }
+    .login-section, .signup-section {
+        width: 70%;
+        padding: 20px;
+        margin: 40px auto;
+    }
+    .left-btm, .right-btm {
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+        padding: 20px;
+    }
+    .left-btm img {
+        width: 100%;
+        max-width: none;
+        margin: 0 auto 20px;
+        display: block;
+    }
+    .left-btm p,
+    .right-btm p,
+    .contact p {
+        width: 90%;
+        text-align: justify;
+        font-size: 16px;
+        line-height: 1.6;
+        font-family: Georgia, serif;
+        margin-bottom: 15px;
+    }
+}

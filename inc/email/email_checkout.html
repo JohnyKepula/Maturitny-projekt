@@ -1,0 +1,36 @@
+<!-- Email zapldatenia + štýl-->
+
+<!DOCTYPE html>
+<html lang="sk">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <style>
+        .email-background { background: #ffffff; width: 100%; margin: 0; padding: 0; }
+        .main-container { width: 100%; max-width: 600px; margin: 0 auto; border-collapse: collapse; }
+        .content-cell { padding: 30px; text-align: center; }
+        .logo-image { display: block; width: 100px; margin: 0 auto 20px; }
+        .main-heading { font-size: 28px; color: #2c3e50; margin: 20px 0; }
+        .body-text { font-size: 16px; color: #34495e; margin: 10px 0; }
+        .order-details { background: #f8f9fa; border-radius: 8px; padding: 15px; margin: 20px auto; max-width: 400px; }
+        .footer-text { font-size: 14px; color: #7f8c8d; margin-top: 20px; }
+    </style>
+</head>
+<body class="email-background">
+    <table class="main-container" role="presentation">
+        <tr>
+            <td class="content-cell">
+                <img class="logo-image" src="https://i.imgur.com/9bW1iFU.png" alt="Logo">
+                <h1 class="main-heading">Potvrdenie objednávky</h1>
+                <p class="body-text">Vážený/á {{username}},</p>
+                <p class="body-text">Ďakujeme za váš nákup! Vaša objednávka bola úspešne zadaná.</p>
+                <div class="order-details">
+                    <p class="body-text"><strong>ID objednávky:</strong> {{order_id}}</p>
+                    <p class="body-text"><strong>Celková cena:</strong> €{{total_price}}</p>
+                </div>
+                <p class="footer-text">&copy; Moja Galéria</p>
+            </td>
+        </tr>
+    </table>
+</body>
+</html>

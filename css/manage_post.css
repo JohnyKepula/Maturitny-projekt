@@ -1,0 +1,169 @@
+.manage-posts-section {
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+    max-width: 50%;
+    min-height: 37vh;
+    margin: 50px auto;
+    padding: 30px;
+    background-color: #f9f9f9;
+    border-radius: 6px;
+    box-shadow: 0 2px 6px rgba(0, 0, 0, 0.1);
+}
+
+.manage-posts-section h1 {
+    font-size: 28px;
+    color: #333;
+    text-align: center;
+    margin-bottom: 25px;
+}
+
+.posts-table {
+    width: 100%;
+    overflow-x: auto;
+}
+
+.posts-table table {
+    width: 100%;
+    border-collapse: collapse;
+    margin-top: 10px;
+}
+
+.posts-table th, 
+.posts-table td {
+    padding: 12px;
+    font-size: 16px;
+    text-align: left;
+    border-bottom: 1px solid #ddd;
+}
+
+.posts-table th {
+    background-color: #f4f4f4;
+    color: #555;
+}
+
+.posts-table tr:nth-child(even) {
+    background-color: #f9f9f9;
+}
+
+.posts-table tr:hover {
+    background-color: #f1f1f1;
+}
+
+.posts-table input,
+.posts-table textarea {
+    width: 100%;
+    padding: 8px;
+    font-size: 16px;
+    border: 1px solid #ccc;
+    border-radius: 4px;
+    background-color: #fff;
+    resize: vertical;
+}
+
+.posts-table textarea {
+    height: 60px;
+}
+
+.posts-table textarea.description-field {
+    width: 100%;
+    height: auto;
+    min-height: 40px;
+    resize: vertical;
+}
+
+.posts-table .btn {
+    display: inline-block;
+    padding: 10px 18px;
+    font-size: 14px;
+    color: white;
+    background-color: #007BFF;
+    border: none;
+    border-radius: 4px;
+    cursor: pointer;
+    transition: 0.3s ease;
+    text-align: center;
+}
+
+.posts-table .btn:hover {
+    background-color: #0056b3;
+}
+
+.posts-table .btn-danger {
+    background-color: #FF4136;
+}
+
+.posts-table .btn-danger:hover {
+    background-color: #d03a2f;
+}
+
+.posts-table td:last-child {
+    text-align: center;
+    display: flex;
+    flex-direction: column;
+    gap: 5px;
+}
+
+@media (max-width: 600px) {
+    .manage-posts-section {
+        max-width: 95%;
+        padding: 20px;
+        margin: 30px auto;
+    }
+    .manage-posts-section h1 {
+        font-size: 24px;
+        margin-bottom: 20px;
+    }
+    .posts-table th, 
+    .posts-table td {
+        padding: 8px;
+        font-size: 14px;
+    }
+    .posts-table input,
+    .posts-table textarea {
+        padding: 6px;
+        font-size: 14px;
+    }
+    .posts-table textarea {
+        height: 45px;
+    }
+    .posts-table textarea.description-field {
+        min-height: 35px;
+    }
+    .posts-table .btn {
+        padding: 8px 12px;
+        font-size: 12px;
+    }
+}
+
+@media (min-width: 601px) and (max-width: 1024px) {
+    .manage-posts-section {
+        max-width: 80%;
+        padding: 25px;
+        margin: 40px auto;
+    }
+    .manage-posts-section h1 {
+        font-size: 26px;
+        margin-bottom: 22px;
+    }
+    .posts-table th, 
+    .posts-table td {
+        padding: 10px;
+        font-size: 15px;
+    }
+    .posts-table input,
+    .posts-table textarea {
+        padding: 7px;
+        font-size: 15px;
+    }
+    .posts-table textarea {
+        height: 55px;
+    }
+    .posts-table textarea.description-field {
+        min-height: 40px;
+    }
+    .posts-table .btn {
+        padding: 9px 14px;
+        font-size: 13px;
+    }
+}

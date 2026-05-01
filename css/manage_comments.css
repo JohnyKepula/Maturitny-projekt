@@ -1,0 +1,116 @@
+.manage-comments-section {
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+    max-width: 50%;
+    margin: 50px auto;
+    padding: 30px;
+    background-color: #f9f9f9;
+    border-radius: 6px;
+    box-shadow: 0 2px 6px rgba(0, 0, 0, 0.1);
+    min-height: 40vh;
+}
+
+.manage-comments-section h1 {
+    font-size: 28px;
+    color: #333;
+    text-align: center;
+    margin-bottom: 25px;
+}
+
+.comments-table {
+    width: 100%;
+    overflow-x: auto;
+}
+
+.comments-table table {
+    width: 100%;
+    border-collapse: collapse;
+}
+
+.comments-table th, 
+.comments-table td {
+    padding: 15px;
+    font-size: 16px;
+    text-align: left;
+    border-bottom: 1px solid #ddd;
+}
+
+.comments-table th {
+    background-color: #f4f4f4;
+    color: #555;
+}
+
+.comments-table tr:nth-child(even) {
+    background-color: #f9f9f9;
+}
+
+.comments-table tr:hover {
+    background-color: #f1f1f1;
+}
+
+.comments-table .btn {
+    display: inline-block;
+    padding: 12px 24px;
+    font-size: 16px;
+    color: white;
+    background-color: #007BFF;
+    border: none;
+    border-radius: 4px;
+    cursor: pointer;
+    transition: 0.3s ease;
+}
+
+.comments-table .btn:hover {
+    background-color: #0056b3;
+}
+
+.comments-table .btn-danger {
+    background-color: #FF4136;
+}
+
+.comments-table .btn-danger:hover {
+    background-color: #d03a2f;
+}
+
+@media (max-width: 600px) {
+    .manage-comments-section {
+        max-width: 90%;
+        padding: 20px;
+        margin: 30px auto;
+    }
+    .manage-comments-section h1 {
+        font-size: 24px;
+        margin-bottom: 15px;
+    }
+    .comments-table th, 
+    .comments-table td {
+        padding: 10px;
+        font-size: 14px;
+    }
+    .comments-table .btn {
+        padding: 8px 16px;
+        font-size: 14px;
+    }
+}
+
+@media (min-width: 601px) and (max-width: 1024px) {
+    .manage-comments-section {
+        max-width: 80%;
+        padding: 25px;
+        margin: 40px auto;
+    }
+    .manage-comments-section h1 {
+        font-size: 26px;
+        margin-bottom: 20px;
+    }
+    .comments-table th, 
+    .comments-table td {
+        padding: 12px;
+        font-size: 15px;
+    }
+    .comments-table .btn {
+        padding: 10px 20px;
+        font-size: 15px;
+    }
+}

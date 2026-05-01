@@ -1,0 +1,119 @@
+.image-container {
+    text-align: center;
+    margin: 20px auto;
+    max-width: 800px;
+}
+
+.image-container img {
+    max-width: 100%;
+    height: auto;
+    border-radius: 10px;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.2);
+}
+
+.image-details {
+    text-align: center;
+    margin: 20px 0;
+}
+
+.image-details h1 {
+    font-size: 2rem;
+    margin-bottom: 10px;
+}
+
+.image-details p {
+    color: #555;
+    font-size: 1rem;
+}
+
+.vote-buttons {
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 10px;
+    margin: 20px 0;
+}
+
+.vote-buttons button {
+    padding: 10px 15px;
+    font-size: 16px;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+    transition: 0.3s ease;
+}
+
+.vote-buttons .like-btn {
+    background-color: #e0f7e9;
+    color: #1a7f3c;
+}
+
+.vote-buttons .like-btn:hover {
+    background-color: #b4ebc6;
+}
+
+.vote-buttons .dislike-btn {
+    background-color: #fde8e8;
+    color: #d32f2f;
+}
+
+.vote-buttons .dislike-btn:hover {
+    background-color: #fab7b7;
+}
+
+.add-to-cart-btn {
+    display: block;
+    margin: 20px auto;
+    background-color: #e67e22;
+    color: #fff;
+    padding: 10px 20px;
+    font-size: 16px;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+    text-transform: uppercase;
+    font-weight: bold;
+    transition: 0.3s ease;
+}
+
+.add-to-cart-btn:hover {
+    background-color: #d35400;
+}
+
+.comments-section {
+    margin-top: 40px;
+    padding: 20px;
+    background-color: #f9f9f9;
+    border-radius: 5px;
+}
+
+.comments-section h2 {
+    font-size: 1.5rem;
+    margin-bottom: 20px;
+    color: #333;
+}
+
+.comments-section p {
+    margin-bottom: 10px;
+    font-size: 14px;
+    color: #555;
+}
+
+.image-wrapper {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    width: 100%;
+    max-width: 750px;
+    height: auto;
+    overflow: hidden;
+    border-radius: 10px;
+    margin: 10px auto;
+}
+
+.gallery-image {
+    width: 100%;
+    height: auto;
+    object-fit: cover;
+}
+
